@@ -11,7 +11,7 @@ header {
     background: url(server_types-2.png);
     background-size: cover;
     display: flex;
-    color: coral;
+    color: rgb(80, 255, 124);
 }
 
 .header_left {
